@@ -1,0 +1,5 @@
+# chezmoi
+*.swp
+*.swo
+*~
+.DS_Store
